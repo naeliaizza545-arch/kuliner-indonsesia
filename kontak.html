@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami - Kuliner Indonesia</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background-color: #fffaf0;
+            color: #333;
+        }
+
+        header {
+            background-color: #d32f2f;
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2.3rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        nav {
+            background-color: #b71c1c;
+            text-align: center;
+            padding: 0.8rem;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: #d32f2f;
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+        }
+
+        section p {
+            text-align: center;
+            font-size: 1.05rem;
+            margin-bottom: 40px;
+        }
+
+        form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+            font-size: 1rem;
+            font-family: "Poppins", sans-serif;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #d32f2f;
+        }
+
+        button {
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #b71c1c;
+        }
+
+        .info {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .info p {
+            margin: 5px 0;
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #d32f2f;
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hubungi Kami</h1>
+        <p>Kami senang mendengar pesan dan saran dari Anda</p>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <section>
+        <h2>Formulir Kontak</h2>
+        <p>Silakan isi formulir di bawah ini untuk menghubungi kami.</p>
+
+        <form action="notif.html" method="post">
+            <label for="nama">Nama Lengkap:</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+
+            <label for="pesan">Pesan:</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+        </form>
+
+        <div class="info">
+            <h2 style="margin-top:40px;">Informasi Kontak</h2>
+            <p>📍 Alamat: Jl. Nusantara No. 45, Jakarta</p>
+            <p>📞 Telepon: 0812-3456-7890</p>
+            <p>📧 Email: kulinerindonesia@gmail.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Kuliner Indonesia | Desain oleh Naeli Aizza TF24A</p>
+    </footer>
+
+</body>
+</html>
